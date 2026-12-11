@@ -1,0 +1,17 @@
+// RESERVA: conteúdo da Aula 1 antiga da trilha Documentação (aula "m2", "Burocracias").
+// Saiu da trilha em 02/12/2026, quando entrou a Aula 1 nova ("Meus documentos no Brasil").
+// Este arquivo NÃO é carregado pelo site. Reaproveitar na Aula 2 (agendamento e atendimento).
+// As traduções em árabe das palavras-chave continuam em conteudo/aulas.js (lista AR).
+
+var RESERVA_DOCUMENTACAO_M2 = {
+  // Palavras-chave (w), Diálogo (d) e Quiz (q), como estavam em conteudo/aulas.js
+  aula:
+{id:"m2",t:"Burocracias",s:"CPF, protocolo, Polícia Federal",goal:"Eu consigo pedir informação sobre documentos e entender o que preciso levar.",
+w:[["documento","document","documento","document"],["CPF","taxpayer ID (CPF)","CPF (número de contribuyente)","numéro de contribuable (CPF)"],["protocolo","registration receipt","comprobante de trámite","récépissé"],["Polícia Federal","Federal Police","Policía Federal","Police fédérale"],["Eu preciso de um CPF.","I need a CPF.","Necesito un CPF.","J’ai besoin d’un CPF."],["Onde eu pego a senha?","Where do I get a ticket number?","¿Dónde saco el turno?","Où puis-je prendre un ticket ?"],["Qual é o endereço?","What is the address?","¿Cuál es la dirección?","Quelle est l’adresse ?"],["Preciso agendar.","I need to book an appointment.","Necesito pedir cita.","Je dois prendre rendez-vous."],["Está faltando algum documento?","Is any document missing?","¿Falta algún documento?","Manque-t-il un document ?"]],
+d:[["Atendente","Boa tarde. Em que posso ajudar?"],["Você","Boa tarde. Eu preciso de um CPF."],["Atendente","Você trouxe um documento com foto?"],["Você","Trouxe meu passaporte e meu protocolo."],["Atendente","Ótimo. Pegue a senha ali, por favor."],["Você","Obrigado! Onde eu pego a senha?"]],
+q:[["Você quer um número de CPF. O que diz?",["Eu preciso de um CPF.","Eu moro em um CPF.","Qual é o seu CPF?"],0],["“Pegar a senha” significa…",["criar uma palavra secreta","pegar um número de atendimento","assinar um papel"],1],["Para marcar um horário, você diz:",["Preciso agendar.","Muito prazer.","Eu sou da Síria."],0]]},
+  // Traduções do Diálogo (inglês, espanhol, francês, árabe)
+  dialogoTrad: [['Good afternoon. How can I help?','Buenas tardes. ¿En qué puedo ayudar?','Bonjour. Comment puis-je vous aider ?','مساء الخير. كيف يمكنني مساعدتك؟'],['Good afternoon. I need a CPF.','Buenas tardes. Necesito un CPF.','Bonjour. J’ai besoin d’un CPF.','مساء الخير. أحتاج إلى رقم CPF.'],['Did you bring an ID with a photo?','¿Trajo un documento con foto?','Avez-vous apporté une pièce d’identité avec photo ?','هل أحضرت وثيقة عليها صورة؟'],['I brought my passport and my registration receipt.','Traje mi pasaporte y mi comprobante de trámite.','J’ai apporté mon passeport et mon récépissé.','أحضرت جواز سفري وإيصال تسجيل طلبي.'],['Great. Take a ticket number over there, please.','Perfecto. Tome el turno allí, por favor.','Parfait. Prenez un ticket là-bas, s’il vous plaît.','ممتاز. خذ رقم الدور من هناك، من فضلك.'],['Thank you! Where do I get the ticket?','¡Gracias! ¿Dónde saco el turno?','Merci ! Où prends-je le ticket ?','شكرًا! من أين آخذ رقم الدور؟']],
+  // Traduções das perguntas do Quiz
+  quizTrad: [['You want a CPF number. What do you say?','Quieres un número de CPF. ¿Qué dices?','Vous voulez un numéro CPF. Que dites-vous ?','تريد رقم CPF. ماذا تقول؟'],['“Pegar a senha” means…','“Pegar a senha” significa…','« Pegar a senha » signifie…','“Pegar a senha” تعني…'],['To book an appointment, you say:','Para pedir cita, dices:','Pour prendre rendez-vous, vous dites :','لحجز موعد، تقول:']]
+};
