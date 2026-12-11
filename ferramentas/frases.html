@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Lista de frases</title></head>
+<body>
+<pre id="frases"></pre>
+<script src="../conteudo/aulas.js"></script>
+<script src="../conteudo/atividades.js"></script>
+<script src="../js/adicionar-aula.js"></script>
+<script src="../conteudo/novas-aulas.js"></script>
+<script src="../js/falas.js"></script>
+<script>
+// Usado por gerar-audios.ps1. O texto sai em base64 para os acentos não se perderem.
+var bytes = new TextEncoder().encode(JSON.stringify(listarFalas()));
+var bin = '';
+bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+document.getElementById('frases').textContent = 'FRASES:' + btoa(bin) + ':FIM';
+</script>
+</body>
+</html>
